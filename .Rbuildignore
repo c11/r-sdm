@@ -1,0 +1,7 @@
+^specs$
+^\.git$
+^\.gitignore$
+^CLAUDE\.md$
+^renv$
+^renv\.lock$
+^\.Rprofile$
